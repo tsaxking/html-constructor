@@ -1,7 +1,7 @@
 {
   "name": "html-constructor",
-  "version": "1.0.0",
-  "description": "",
+  "version": "4.0.0",
+  "description": "A powerful, lightweight template engine with Svelte-like syntax for server-side rendering. Features variables, conditionals, loops, and includes with {{ }} notation.",
   "main": "lib/cjs/index.js",
   "module": "lib/esm/index.js",
   "types": "lib/esm/index.d.ts",
@@ -11,12 +11,25 @@
     "test": "vitest --disable-console-intercept",
     "run": "npx vite-node ./src/file.test.ts"
   },
-  "keywords": [],
+  "keywords": [
+    "template", 
+    "templating", 
+    "html", 
+    "server-side-rendering", 
+    "ssr", 
+    "svelte", 
+    "handlebars",
+    "mustache",
+    "template-engine",
+    "typescript",
+    "minification"
+  ],
   "author": "",
-  "license": "ISC",
+  "license": "MIT",
   "dependencies": {
     "@eslint/compat": "^1.2.4",
     "expr-eval": "^2.0.2",
+    "html-minifier-terser": "^7.2.0",
     "node-html-parser": "^7.0.1",
     "prettier": "^3.4.2",
     "ts-utils": "github:tsaxking/global-ts-utilities",
@@ -28,6 +41,7 @@
   "devDependencies": {
     "@esbuild-kit/esm-loader": "^2.6.5",
     "@total-typescript/ts-reset": "^0.6.1",
+    "@types/html-minifier-terser": "^7.0.2",
     "@types/node": "^22.13.1"
   }
 }

@@ -1,0 +1,8 @@
+<footer class="site-footer">
+    <p>&copy; {{ year }} {{ company }}</p>
+    <div class="links">
+        {{ #each links }}
+            <a href="{{ url }}">{{ text }}</a>
+        {{ /each }}
+    </div>
+</footer>

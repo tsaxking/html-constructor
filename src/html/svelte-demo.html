@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ title }}</title>
+</head>
+<body>
+    <h1>Welcome to {{ siteName }}!</h1>
+    
+    <!-- Simple variable -->
+    <p>Current user: {{ user.name }}</p>
+    
+    <!-- Conditional rendering -->
+    {{ #if user.isLoggedIn }}
+        <div class="user-dashboard">
+            <h2>Dashboard</h2>
+            {{ #if user.isAdmin }}
+                <p>Admin privileges active</p>
+                <a href="/admin">Admin Panel</a>
+            {{ else }}
+                <p>Regular user access</p>
+                <a href="/profile">Edit Profile</a>
+            {{ /if }}
+        </div>
+    {{ else }}
+        <div class="login-prompt">
+            <h2>Please Log In</h2>
+            <button>Login</button>
+        </div>
+    {{ /if }}
+    
+    <!-- Loop through items -->
+    <div class="items">
+        <h3>Items ({{ items.length }} total):</h3>
+        {{ #each items }}
+            <div class="item item-{{ $index }}">
+                <h4>{{ name }}</h4>
+                <p>Price: ${{ price }}</p>
+                {{ #if $first }}
+                    <span class="badge">First Item!</span>
+                {{ /if }}
+                {{ #if $last }}
+                    <span class="badge">Last Item!</span>
+                {{ /if }}
+            </div>
+        {{ /each }}
+    </div>
+    
+    <!-- Nested loops -->
+    {{ #each categories }}
+        <div class="category">
+            <h3>{{ name }}</h3>
+            {{ #each products }}
+                <div class="product">
+                    <span>{{ name }} - ${{ price }}</span>
+                </div>
+            {{ /each }}
+        </div>
+    {{ /each }}
+    
+    <!-- Include another template -->
+    {{ #render footer.html footerData }}
+    
+    <!-- Script evaluation still works -->
+    <script cstr id="dateScript">
+        return new Date().toLocaleDateString();
+    </script>
+</body>
+</html>
