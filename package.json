@@ -1,6 +1,6 @@
 {
   "name": "html-constructor",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "description": "",
   "main": "lib/cjs/index.js",
   "module": "lib/esm/index.js",
@@ -19,7 +19,7 @@
     "expr-eval": "^2.0.2",
     "node-html-parser": "^7.0.1",
     "prettier": "^3.4.2",
-    "ts-utils": "github:tsaxking/global-ts-utilities",
+    "ts-utils": "git+https://github.com/saxking/global-ts-utilities.git#08fb5e3bb13d672872f82a23c746c194d61c1cc9",
     "typescript": "^5.7.3",
     "vite-node": "^3.0.5",
     "vitest": "^2.1.8",
